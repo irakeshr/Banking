@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Banking Solutions</title>
+    <link href="data:image/x-icon;base64," rel="icon" type="image/x-icon" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#0da6f2",
+              "background-light": "#f5f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              display: ["Manrope"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200"
+  >
+    <div class="flex min-h-screen flex-col">
+      <header
+        class="border-b border-primary/20 dark:border-primary/10 px-4 sm:px-6 lg:px-8"
+      >
+        <div class="container mx-auto flex h-16 items-center justify-between">
+          <div class="flex items-center gap-3">
+            <div class="h-8 w-8 text-primary">
+              <svg
+                fill="none"
+                viewBox="0 0 48 48"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M44 11.2727C44 14.0109 39.8386 16.3957 33.69 17.6364C39.8386 18.877 44 21.2618 44 24C44 26.7382 39.8386 29.123 33.69 30.3636C39.8386 31.6043 44 33.9891 44 36.7273C44 40.7439 35.0457 44 24 44C12.9543 44 4 40.7439 4 36.7273C4 33.9891 8.16144 31.6043 14.31 30.3636C8.16144 29.123 4 26.7382 4 24C4 21.2618 8.16144 18.877 14.31 17.6364C8.16144 16.3957 4 14.0109 4 11.2727C4 7.25611 12.9543 4 24 4C35.0457 4 44 7.25611 44 11.2727Z"
+                  fill="currentColor"
+                ></path>
+              </svg>
+            </div>
+            <h2 class="text-xl font-bold text-gray-900 dark:text-white">
+          Banking Solutions
+            </h2>
+          </div>
+          <nav class="hidden items-center gap-6 md:flex">
+            <a
+              class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary"
+              href="#"
+              >Home</a
+            >
+            <a
+              class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary"
+              href="#"
+              >Services</a
+            >
+            <a
+              class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary"
+              href="#"
+              >About</a
+            >
+            <a
+              class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary"
+              href="#"
+              >Contact</a
+            >
+          </nav>
+          <div class="flex items-center gap-4">
+            <button
+              id="Login"
+            class="rounded-lg bg-primary/10 px-4 py-2 text-sm font-bold text-primary transition-colors hover:bg-primary/20 dark:bg-primary/20 dark:hover:bg-primary/30"
+            >
+              Login
+            </button>
+            <button
+              class="hidden rounded-lg bg-primary px-4 py-2 text-sm font-bold text-white transition-opacity hover:opacity-90 md:block"
+            >
+              Register
+            </button>
+          </div>
+        </div>
+      </header>
+      <main class="flex-grow">
+        <div
+          class="container mx-auto flex flex-1 items-center justify-center px-4 py-12 sm:px-6 lg:px-8"
+        >
+          <div class="w-full max-w-md space-y-8">
+            <div>
+              <h2
+                class="mt-6 text-center text-3xl font-bold tracking-tight text-gray-900 dark:text-white"
+              >
+                Create Your Account
+              </h2>
+              <p
+                class="mt-2 text-center text-sm text-gray-600 dark:text-gray-400"
+              >
+                Already have an account?
+                <a
+                  class="font-medium text-primary hover:text-primary/90"
+                  href="#"
+                >
+                  Login here
+                </a>
+              </p>
+            </div>
+            <form action="#" class="mt-8 space-y-6">
+              <div class="space-y-4 rounded-lg">
+                <div>
+                  <label class="sr-only" for="full-name">Full Name</label>
+                  <input
+                    class="relative block w-full appearance-none rounded-lg border border-gray-300 bg-background-light px-3 py-4 text-gray-900 placeholder-gray-500 focus:z-10 focus:border-primary focus:outline-none focus:ring-primary dark:border-gray-700 dark:bg-background-dark dark:text-white dark:placeholder-gray-400 dark:focus:border-primary sm:text-sm"
+                    id="Name"
+                    name="name"
+                    placeholder="Full Name"
+                    required=""
+                    type="text"
+                  />
+                </div>
+                <div>
+                  <label class="sr-only" for="email-address"
+                    >Account Number</label
+                  >
+                  <input
+                    autocomplete="email"
+                    class="relative block w-full appearance-none rounded-lg border border-gray-300 bg-background-light px-3 py-4 text-gray-900 placeholder-gray-500 focus:z-10 focus:border-primary focus:outline-none focus:ring-primary dark:border-gray-700 dark:bg-background-dark dark:text-white dark:placeholder-gray-400 dark:focus:border-primary sm:text-sm"
+                    id="account"
+                    name="account"
+                    placeholder="Account No"
+                    required=""
+                    type="number"
+                  />
+                </div>
+                <div>
+                  <label class="sr-only" for="password">Password</label>
+                  <input
+                    autocomplete="new-password"
+                    class="relative block w-full appearance-none rounded-lg border border-gray-300 bg-background-light px-3 py-4 text-gray-900 placeholder-gray-500 focus:z-10 focus:border-primary focus:outline-none focus:ring-primary dark:border-gray-700 dark:bg-background-dark dark:text-white dark:placeholder-gray-400 dark:focus:border-primary sm:text-sm"
+                    id="password"
+                    name="password"
+                    placeholder="Password"
+                    required=""
+                    type="password"
+                  />
+                </div>
+                <div>
+                  <label class="sr-only" for="confirm-password"
+                    >Confirm Password</label
+                  >
+                  <input
+                    autocomplete="new-password"
+                    class="relative block w-full appearance-none rounded-lg border border-gray-300 bg-background-light px-3 py-4 text-gray-900 placeholder-gray-500 focus:z-10 focus:border-primary focus:outline-none focus:ring-primary dark:border-gray-700 dark:bg-background-dark dark:text-white dark:placeholder-gray-400 dark:focus:border-primary sm:text-sm"
+                    id="confirm_password"
+                    name="confirm"
+                    placeholder="Confirm Password"
+                    required=""
+                    type="password"
+                  />
+                </div>
+              </div>
+              <div>
+                <button
+                  id="Create"
+                  class="group relative flex w-full justify-center rounded-lg border border-transparent bg-primary px-4 py-3 text-sm font-bold text-white transition-opacity hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 dark:focus:ring-offset-background-dark"
+                  type="button"
+                >
+                  Create Account
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </main>
+    </div>
+    <script>
+      document.querySelector("#Login").onclick = () => {
+        window.location.href = "./login.html";
+      };
+      document.querySelector("#Create").onclick = () => {
+        let user = {
+          Name:Name.value,
+          AccountNo: account.value,
+          Password: password.value,
+          ConfirmPassword:confirm_password.value,
+          Balance:0,
+        };
+       if([Name.value, account.value, password.value, confirm_password.value]
+   .some(val => val.trim() === "")) {
+   alert("please fill the Form properly");
+   return;
+}
+if(localStorage.getItem(user.AccountNo)){
+  alert("the Acount number Already exist!!")
+}else{
+  
+        localStorage.setItem(user.AccountNo, JSON.stringify(user));
+
+        document.querySelectorAll("input").forEach((input)=>{
+input.value="";})
+
+alert("Registration Successfully Completed!!✅")
+window.location.href="./login.html"
+}
+
+        
+      };
+    </script>
+  </body>
+</html>

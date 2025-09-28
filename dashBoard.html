@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Banking</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#0da6f2",
+              "background-light": "#f5f7f8",
+              "background-dark": "#101c22",
+              "surface-dark": "#1a2831",
+            },
+            fontFamily: {
+              display: ["Manrope"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200"
+  >
+    <div class="flex min-h-screen w-full flex-col">
+      <header
+        class="sticky top-0 z-10 border-b border-gray-200/10 bg-background-light/80 dark:bg-background-dark/80 px-4 py-3 backdrop-blur-sm sm:px-6 lg:px-8"
+      >
+        <div class="mx-auto flex max-w-7xl items-center justify-between">
+          <div class="flex items-center gap-4">
+            <div
+              class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary/20 text-primary"
+            >
+              <svg
+                fill="none"
+                height="20"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                width="20"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                <path d="M2 17l10 5 10-5"></path>
+                <path d="M2 12l10 5 10-5"></path>
+              </svg>
+            </div>
+            <h1 class="text-xl font-bold text-gray-900 dark:text-white">
+              Banking
+            </h1>
+          </div>
+          <nav class="hidden items-center gap-6 md:flex">
+            <a
+              class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary"
+              href="#"
+              id="Home"
+              >Home</a
+            >
+            <a
+              class="text-sm font-medium text-primary dark:text-primary"
+              href="#"
+              >Dashboard</a
+            >
+           
+          </nav>
+          <div class="flex items-center gap-4">
+            <button
+              class="flex h-10 w-10 items-center justify-center rounded-full bg-transparent text-gray-500 transition-colors hover:bg-gray-500/10 hover:text-primary dark:text-gray-400 dark:hover:bg-gray-400/10"
+            >
+              <span class="material-symbols-outlined"> notifications </span>
+            </button>
+            <div
+              class="h-10 w-10 rounded-full bg-cover bg-center"
+              style="background-image: url('./src/profile-user.png')"
+            ></div>
+          </div>
+        </div>
+      </header>
+      <main class="flex-1">
+        <div class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+          <div class="mb-8">
+            <h2
+              class="text-4xl font-bold tracking-tight text-gray-900 dark:text-white"
+            ></h2>
+          </div>
+          <div class="grid grid-cols-1 gap-8 lg:grid-cols-2">
+            <div class="rounded-xl bg-surface-dark p-6 shadow-lg">
+              <h3 class="text-2xl font-bold text-white mb-6">Withdraw</h3>
+              <form class="space-y-6">
+                <div>
+                  <label
+                    class="block text-sm font-medium text-gray-300"
+                    for="withdraw-amount"
+                    >Amount</label
+                  >
+                  <div class="mt-1 relative rounded-md shadow-sm">
+                    <div
+                      class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3"
+                    >
+                      <span class="text-gray-400 sm:text-sm">₹</span>
+                    </div>
+                    <input
+                      class="block w-full rounded-md border-gray-600 bg-background-dark py-3 pl-7 pr-12 text-white focus:border-primary focus:ring-primary sm:text-sm"
+                      id="withdraw_amount"
+                      name="withdraw-amount"
+                      placeholder="0.00"
+                      type="number"
+                    />
+                    <div
+                      class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3"
+                    >
+                      <span class="text-gray-400 sm:text-sm">USD</span>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <label
+                    class="block text-sm font-medium text-gray-300"
+                    for="withdraw-password"
+                    >Password</label
+                  >
+                  <input
+                    class="mt-1 block w-full rounded-md border-gray-600 bg-background-dark py-3 px-4 text-white focus:border-primary focus:ring-primary sm:text-sm"
+                    id="withdraw_password"
+                    name="withdraw-password"
+                    type="password"
+                  />
+                </div>
+                <button
+                  class="w-full flex items-center justify-center rounded-lg bg-primary px-5 py-3 text-sm font-bold text-white shadow-lg transition-transform hover:scale-105 hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background-dark"
+                  type="button"
+                  id="Withdraw_but"
+                >
+                  <span>Withdraw</span>
+                  <span class="material-symbols-outlined ml-2">
+                    arrow_downward
+                  </span>
+                </button>
+              </form>
+              <!-- create a h1 tag with high tailwind style for show balance -->
+
+              <h1 class="text-5xl font-extrabold text-white mt-8 text-center">
+                Balance: $<span id="balance">0000</span>
+              </h1>
+            </div>
+            <div class="rounded-xl bg-surface-dark p-6 shadow-lg">
+              <h3 class="text-2xl font-bold text-white mb-6">Deposit</h3>
+              <form class="space-y-6">
+                <div>
+                  <label
+                    class="block text-sm font-medium text-gray-300"
+                    for="deposit-amount"
+                    >Amount</label
+                  >
+                  <div class="mt-1 relative rounded-md shadow-sm">
+                    <div
+                      class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3"
+                    >
+                      <span class="text-gray-400 sm:text-sm">₹</span>
+                    </div>
+                    <input
+                      class="block w-full rounded-md border-gray-600 bg-background-dark py-3 pl-7 pr-12 text-white focus:border-primary focus:ring-primary sm:text-sm"
+                      id="Deposit_amount"
+                      name="deposit-amount"
+                      placeholder="0.00"
+                      type="text"
+                    />
+                    <div
+                      class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3"
+                    >
+                      <span class="text-gray-400 sm:text-sm">USD</span>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <label
+                    class="block text-sm font-medium text-gray-300"
+                    for="Deposit_password"
+                    >Password</label
+                  >
+                  <input
+                    class="mt-1 block w-full rounded-md border-gray-600 bg-background-dark py-3 px-4 text-white focus:border-primary focus:ring-primary sm:text-sm"
+                    id="Deposit_password"
+                    name="deposit-password"
+                    type="password"
+                  />
+                </div>
+                <button
+                  class="w-full flex items-center justify-center rounded-lg bg-green-500 px-5 py-3 text-sm font-bold text-white shadow-lg transition-transform hover:scale-105 hover:bg-green-500/90 focus:outline-none focus:ring-2 focus:ring-green-500 focus:ring-offset-2 focus:ring-offset-background-dark"
+                  type="button"
+                  id="Deposit_btn"
+                >
+                  <span>Deposit</span>
+                  <span class="material-symbols-outlined ml-2">
+                    arrow_upward
+                  </span>
+                </button>
+              </form>
+              <h1 class="text-5xl font-extrabold text-white mt-8 text-center">
+                Balance: $<span id="balance">0000</span>
+              </h1>
+            </div>
+          </div>
+          <div class="mt-8 rounded-xl bg-surface-dark p-6 shadow-lg">
+            <h3 class="text-2xl font-bold text-white mb-6">
+              Transaction History
+            </h3>
+            <div class="overflow-x-auto">
+              <table class="min-w-full divide-y divide-gray-700">
+                <thead class="bg-background-dark">
+                  <tr>
+                    <th
+                      class="py-3.5 pl-4 pr-3 text-left text-sm font-semibold text-white sm:pl-6"
+                      scope="col"
+                    >
+                      Transaction
+                    </th>
+                    <th
+                      class="px-3 py-3.5 text-left text-sm font-semibold text-white"
+                      scope="col"
+                    >
+                      Date
+                    </th>
+                    <th
+                      class="px-3 py-3.5 text-left text-sm font-semibold text-white"
+                      scope="col"
+                    >
+                      Status
+                    </th>
+                    <th
+                      class="px-3 py-3.5 text-right text-sm font-semibold text-white"
+                      scope="col"
+                    >
+                      Amount
+                    </th>
+                  </tr>
+                </thead>
+                <tbody
+                  id="Tbody"
+                  class="divide-y divide-gray-800 bg-surface-dark"
+                ></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+    <script>
+      document.querySelector("#Home").onclick = () => {
+        window.location.href = "./index.html";
+      };
+
+      let current_user = JSON.parse(localStorage.getItem("current_user"));
+      let user_detail = JSON.parse(
+        localStorage.getItem(current_user.AccountNo)
+      );
+      console.log(user_detail);
+      document.querySelector("h2").innerHTML = `Welcome ${current_user.Name}`;
+
+      document.querySelector("#Withdraw_but").onclick = () => {
+        let pass = document.querySelector("#withdraw_password").value;
+        let Amount = document.querySelector("#withdraw_amount").value;
+
+        let transactions = {
+          Transaction: "Withdraw",
+          date: new Date().toLocaleDateString("en-US", {
+           year: "numeric",
+  month: "short",
+  day: "numeric",
+  hour: "2-digit",
+  minute: "2-digit",
+  second: "2-digit",
+  hour12: true,
+          }),
+          Status: true,
+          Amount: `-$ ${Amount}`,
+        };
+        console.log(transactions);
+        if (pass == "" || Amount == "") {
+          alert("pleas fill the form!!");
+          return;
+        }
+        console.log(user_detail);
+        if (user_detail.Password == pass) {
+          if (user_detail.Balance < Amount || Amount < 0) {
+            alert("insuficient Balance!!!");
+            transactions.Status = false;
+            transactions.Amount = `-$ ${Amount}`;
+            let tbody = document.querySelector("#Tbody");
+            let tr = document.createElement("tr");
+            tr.innerHTML = `
+            <td
+                      class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-white sm:pl-6"
+                    >
+                      ${transactions.Transaction}
+                    </td>
+                    <td
+                      class="whitespace-nowrap px-3 py-4 text-sm text-gray-400"
+                    >
+                      ${transactions.date}
+                    </td>
+                    <td
+                      class="whitespace-nowrap px-3 py-4 text-sm text-gray-400"
+                    >
+                    
+                      <span
+                        class="inline-flex items-center rounded-full bg-red-500/10 px-2 py-1 text-xs font-medium text-red-400"
+                        >${transactions.Status ? "Completed" : "Failed"}
+                      </span
+                      >
+                    </td>
+                    <td
+                      class="whitespace-nowrap px-3 py-4 text-right text-sm font-medium text-green-400"
+                    >
+                       ${transactions.Amount}
+                    </td>
+           `;
+            tbody.prepend(tr);
+
+            return;
+          } else {
+            user_detail.Balance -= Number(
+              document.querySelector("#withdraw_amount").value
+            );
+
+            console.log(user_detail.Balance);
+            console.log(user_detail.AccountNo);
+            localStorage.setItem(
+              user_detail.AccountNo,
+              JSON.stringify(user_detail)
+            );
+            document.querySelectorAll("#balance").forEach((val)=>{ val.innerHTML = user_detail.Balance})   
+            alert("Withdraw Successfully Completed!!✅");
+
+            transactions.Status = true;
+            transactions.Amount = `-₹ ${Amount}`;
+            let tbody = document.querySelector("#Tbody");
+            let tr = document.createElement("tr");
+            tr.innerHTML = `
+            <td
+                      class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-white sm:pl-6"
+                    >
+                      ${transactions.Transaction}
+                    </td>
+                    <td
+                      class="whitespace-nowrap px-3 py-4 text-sm text-gray-400"
+                    >
+                      ${transactions.date}
+                    </td>
+                    <td
+                      class="whitespace-nowrap px-3 py-4 text-sm text-gray-400"
+                    >
+                    
+                      <span
+                        class="inline-flex items-center rounded-full bg-green-500/10 px-2 py-1 text-xs font-medium text-green-400"
+                        >${transactions.Status ? "Completed" : "Failed"}
+                      </span
+                      >
+                    </td>
+                    <td
+                      class="whitespace-nowrap px-3 py-4 text-right text-sm font-medium text-green-400"
+                    >
+                       ${transactions.Amount}
+                    </td>
+           `;
+            tbody.prepend(tr);
+
+            document
+              .querySelectorAll("input")
+              .forEach((input) => (input.value = ""));
+          }
+        } else {
+          alert("pleas check your password!!");
+          document
+            .querySelectorAll("input")
+            .forEach((input) => (input.value = ""));
+        }
+      };
+      // Deposit Section
+
+      document.querySelector("#Deposit_btn").onclick = () => {
+        let pass = document.querySelector("#Deposit_password").value;
+        let Amount = document.querySelector("#Deposit_amount").value;
+
+        
+        let transactions = {
+          Transaction: "Withdraw",
+          date: new Date().toLocaleDateString("en-US", {
+           year: "numeric",
+  month: "short",
+  day: "numeric",
+  hour: "2-digit",
+  minute: "2-digit",
+  second: "2-digit",
+  hour12: true,
+          }),
+          Status: true,
+          Amount: `-$ ${Amount}`,
+        };
+        if (pass == "" || Amount == "") {
+          alert("pleas fill the form!!");
+          return;
+        }
+
+        console.log(user_detail);
+        if (user_detail.Password == pass) {
+          user_detail.Balance += Number(Amount);
+
+          console.log(user_detail.AccountNo);
+          localStorage.setItem(
+            user_detail.AccountNo,
+            JSON.stringify(user_detail)
+          );
+          document
+            .querySelectorAll("#balance")
+            .forEach((val) => (val.innerHTML = user_detail.Balance));
+          alert("Deposit Successfully Completed!!✅");
+
+          document
+            .querySelectorAll("input")
+            .forEach((input) => (input.value = ""));
+
+          transactions.Status = true;
+          transactions.Amount = `-₹ ${Amount}`;
+          let tbody = document.querySelector("#Tbody");
+          let tr = document.createElement("tr");
+          tr.innerHTML = `
+            <td
+                      class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-white sm:pl-6"
+                    >
+                      ${transactions.Transaction}
+                    </td>
+                    <td
+                      class="whitespace-nowrap px-3 py-4 text-sm text-gray-400"
+                    >
+                      ${transactions.date}
+                    </td>
+                    <td
+                      class="whitespace-nowrap px-3 py-4 text-sm text-gray-400"
+                    >
+                    
+                      <span
+                        class="inline-flex items-center rounded-full bg-green-500/10 px-2 py-1 text-xs font-medium text-green-400"
+                        >${transactions.Status ? "Completed" : "Failed"}
+                      </span
+                      >
+                    </td>
+                    <td
+                      class="whitespace-nowrap px-3 py-4 text-right text-sm font-medium text-green-400"
+                    >
+                       ${transactions.Amount}
+                    </td>
+           `;
+          tbody.prepend(tr);
+        } else {
+          alert("pleas check your password!!");
+          document
+            .querySelectorAll("input")
+            .forEach((input) => (input.value = ""));
+        }
+      };
+
+
+    </script>
+  </body>
+</html>
